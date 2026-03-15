@@ -1,8 +1,6 @@
 
   # Women Safety App Website
 
-  This is a code bundle for Women Safety App Website. The original project is available at https://www.figma.com/design/BUehAZDqtHMZRKqodADmMJ/Women-Safety-App-Website.
-
   ## Running the code
 
   Run `npm i` to install the dependencies.
